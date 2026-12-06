@@ -5,10 +5,10 @@ An interactive two-page Power BI report analyzing international restaurant perfo
 ## Dashboard Preview
 
 ### Page 1: Global Performance Overview
-![Global Overview](./Screenshot%202026-10-03%20135744.png)
+![Global Overview](./Global%20Performance%20page%201.png)
 
 ### Page 2: Restaurant & Cuisine Deep Dive
-![Restaurant Details](./Screenshot%202026-10-06%20121531.png)
+![Restaurant Details](./Restaurant%20and%20Cuisine%20Deep%20Dive%20page%202.png)
 
 ## Problem Statement
 Restaurant aggregators operate across diverse markets with varying pricing tiers, delivery preferences, and customer satisfaction levels. This project consolidates global Zomato restaurant data to uncover regional market leaders, price-to-rating trends, and service adoption patterns.
